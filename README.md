@@ -71,7 +71,7 @@ AI ticket triage that assigns each ticket based on its content and each person's
 ## GitHub Stats
 
 <!-- stats:start -->
-**2,473** commits in the last year | **436** pull requests | **545** issues | **30** repos contributed to in the last year
+**2,475** commits in the last year | **436** pull requests | **545** issues | **30** repos contributed to in the last year
 
-TypeScript 31% | Python 26% | Svelte 20% | C++ 13% | Other 10%
+TypeScript 29% | Python 25% | Svelte 19% | C++ 12% | Other 15%
 <!-- stats:end -->
