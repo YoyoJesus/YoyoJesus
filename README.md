@@ -75,6 +75,8 @@ AI ticket triage that assigns each ticket based on its content and each person's
 
 | Badge | Certification |
 | :---: | :---: |
+| <img src="./profile/cert-ccna-srwe.png" alt="Cisco" height="40"> | CCNA: Switching, Routing, and Wireless Essentials |
+| <img src="./profile/cert-ccna-itn.png" alt="Cisco" height="40"> | CCNA: Introduction to Networks |
 | <img src="./profile/cert-gmrs.png" alt="FCC" height="40"> | General Mobile Radio Service (GMRS) License |
 | <img src="./profile/cert-citi.svg" alt="CITI Program" height="40"> | Biomedical Responsible Conduct of Research Course 1 |
 | <img src="./profile/cert-citi.svg" alt="CITI Program" height="40"> | Social and Behavioral Research |

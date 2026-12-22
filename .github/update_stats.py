@@ -8,12 +8,24 @@ from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
+from urllib.request import urlopen
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 THEMES = {  # keyed by file suffix
     "": {"text": "#1f2328", "card": "#f6f8fa", "line": "#d1d9e0", "accent": "#0b2a6b"},
     "-dark": {"text": "#e6edf3", "card": "#151b23", "line": "#3d444d", "accent": "#efab00"},
+}
+DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0"
+# GitHub language names that Devicon lists under another name
+DEVICON_NAMES = {
+    "Dockerfile": "docker",
+    "HCL": "terraform",
+    "Jupyter Notebook": "jupyter",
+    "Nix": "nixos",
+    "Shell": "bash",
+    "Vue": "vuejs",
 }
 # shortcut: reads the first 100 owned repos, paginate if there are ever more
 QUERY = """
@@ -152,9 +164,35 @@ def summarize(user: dict, days: dict[date, int]) -> tuple[list[Stat], list[Langu
     return stats, [(name, colors[name], size / total) for name, size in top]
 
 
+def fetch(path: str) -> str:
+    with urlopen(f"{DEVICON}/{path}", timeout=15) as response:
+        return response.read().decode("utf-8")
+
+
+def download_logo(language: str, path: Path) -> bool:
+    """Save the language's Devicon logo. A missing logo must never stop the stats from updating."""
+    wanted = DEVICON_NAMES.get(language, language).lower()
+    try:
+        for icon in json.loads(fetch("devicon.json")):
+            if wanted not in (name.lower() for name in [icon["name"], *icon["altnames"]]):
+                continue
+            slug, versions = icon["name"], icon["versions"]["svg"]
+            version = "original" if "original" in versions else versions[0]
+            source = fetch(f"icons/{slug}/{slug}-{version}.svg")
+            ElementTree.fromstring(source)
+            source = re.sub(r"<\?xml.*?\?>|<!DOCTYPE[^>]*>|<!--.*?-->", "", source, flags=re.S).strip()
+            # logos share one SVG, so their ids must not clash
+            source = re.sub(r'(\bid="|url\(#|href="#)', rf"\g<1>{slug}-", source)
+            path.write_text(source + "\n", encoding="utf-8")
+            return True
+    except (OSError, ValueError, ElementTree.ParseError) as error:
+        print(f"no logo for {language}: {error}", file=sys.stderr)
+    return False
+
+
 def logo(name: str) -> str:
     path = ROOT / f".github/logos/{name}.svg"
-    if not path.exists():
+    if not path.exists() and not download_logo(name, path):
         return ""
     return re.sub(
         r"<svg ([^>]*)>",
