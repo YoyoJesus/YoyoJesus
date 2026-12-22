@@ -3,20 +3,27 @@
 <p align="center"><b>Senior Computer Science Student and Researcher at Kent State University</b></p>
 
 <p align="center">
-<a href="https://linkedin.com/in/austin-sternberg-765620218"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"></a>
-<a href="https://www.youtube.com/@yoyojesus"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40"></a>
-<a href="https://x.com/CBooted25144"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><img src="https://cdn.simpleicons.org/x/000000" alt="X" height="30" width="40"></picture></a>
-<a href="https://asternberg.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/web.svg?color=%23ffffff"><img src="https://api.iconify.design/mdi/web.svg?color=%23000000" alt="Personal Website" height="30" width="40"></picture></a>
-<a href="mailto:austinsternberg45@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gmail/ffffff"><img src="https://cdn.simpleicons.org/gmail/000000" alt="Email" height="30" width="40"></picture></a>
+<a href="https://linkedin.com/in/austin-sternberg-765620218"><img src="./profile/link-linkedin.svg" alt="LinkedIn" height="34"></a>
+<a href="https://www.youtube.com/@yoyojesus"><img src="./profile/link-youtube.svg" alt="YouTube" height="34"></a>
+<a href="https://x.com/CBooted25144"><img src="./profile/link-x.svg" alt="X" height="34"></a>
+<a href="https://asternberg.xyz"><img src="./profile/link-website.svg" alt="Personal Website" height="34"></a>
+<a href="mailto:austinsternberg45@gmail.com"><img src="./profile/link-email.svg" alt="Email" height="34"></a>
 </p>
 
 <h2 align="center">About Me</h2>
 
 <p align="center">
 Currently working on <a href="https://bingo.hacksu.com/">HacKSU's Bingo System</a><br>
-Currently learning <b>SvelteKit, Meshtastic, PostgreSQL, and Reticulum</b><br>
 President at <a href="https://github.com/hacksu">HacKSU</a><br>
 Lead Developer and President of <a href="https://ksucombat.vercel.app/">KSU Combat Robotics</a>
+</p>
+
+<p align="center">
+Currently learning<br>
+<img src="./profile/tech-sveltekit.svg" alt="SvelteKit" height="28">
+<img src="./profile/tech-meshtastic.svg" alt="Meshtastic" height="28">
+<img src="./profile/tech-postgresql.svg" alt="PostgreSQL" height="28">
+<img src="./profile/tech-reticulum.svg" alt="Reticulum" height="28">
 </p>
 
 <p align="center">
@@ -64,13 +71,17 @@ AI ticket triage that assigns each ticket based on its content and each person's
 
 <h2 align="center">Certifications</h2>
 
-<p align="center">
-General Mobile Radio Service (GMRS) License<br>
-Biomedical Responsible Conduct of Research Course 1 (CITI Program)<br>
-Social and Behavioral Research (CITI Program)<br>
-Testout Security Pro<br>
-Testout Hybrid Server Pro: Core
-</p>
+<div align="center">
+
+| Badge | Certification |
+| :---: | :---: |
+| <img src="./profile/cert-gmrs.png" alt="FCC" height="40"> | General Mobile Radio Service (GMRS) License |
+| <img src="./profile/cert-citi.svg" alt="CITI Program" height="40"> | Biomedical Responsible Conduct of Research Course 1 |
+| <img src="./profile/cert-citi.svg" alt="CITI Program" height="40"> | Social and Behavioral Research |
+| <img src="./profile/cert-security-pro.png" alt="TestOut" height="40"> | Testout Security Pro |
+| <img src="./profile/cert-hybrid-server-pro.png" alt="TestOut" height="40"> | Testout Hybrid Server Pro: Core |
+
+</div>
 
 <h2 align="center">GitHub Stats</h2>
 
