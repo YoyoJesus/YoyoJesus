@@ -1,4 +1,4 @@
-# Hi, I'm Austin Sternberg
+<img src="./profile/banner.svg" alt="Austin Sternberg" width="100%">
 
 Senior Computer Science Student and Researcher at Kent State University
 
@@ -52,8 +52,10 @@ AI ticket triage that assigns each ticket based on its content and each person's
 
 `Python` `Svelte` `TypeScript` | [Devpost](https://devpost.com/software/triage-flow)
 
-## More Awards
+## Achievements and Awards
 
+- 1st place at HackDearborn 4 with [BluQ](https://devpost.com/software/bluq)
+- Multi-winner at Nexhacks 2026 with [narr0w](https://devpost.com/software/triage-flow)
 - 4th place at Hack Ohio
 - 1st place in Quantum CTF @ BsideCLE 2026
 - 1st place CTF Track @ HackTheNest 2026
@@ -68,19 +70,8 @@ AI ticket triage that assigns each ticket based on its content and each person's
 
 ## GitHub Stats
 
-<div align="center">
+<!-- stats:start -->
+**2,473** commits in the last year | **436** pull requests | **545** issues | **30** repos contributed to in the last year
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
-  <img alt="GitHub Stats Card" src="./profile/stats.svg" height="180">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
-  <img alt="Top Languages" src="./profile/top-langs.svg" height="180">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg">
-  <img alt="GitHub Streak" src="./profile/streak.svg" height="180">
-</picture>
-
-</div>
+TypeScript 31% | Python 26% | Svelte 20% | C++ 13% | Other 10%
+<!-- stats:end -->
