@@ -13,10 +13,35 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-Currently working on <a href="https://bingo.hacksu.com/">HacKSU's Bingo System</a><br>
-President at <a href="https://github.com/hacksu">HacKSU</a><br>
-Lead Developer and President of <a href="https://ksucombat.vercel.app/">KSU Combat Robotics</a>
+I'm drawn to cybersecurity and networking: understanding how systems work, finding weak spots, and making them stronger.
+I build tools, compete in CTFs, and turn hackathon ideas into working projects.
 </p>
+
+<div align="center">
+<table>
+<tr>
+<td width="120" align="center"><a href="https://github.com/hacksu"><img src="./profile/hacksu.svg" alt="HacKSU" width="96"></a></td>
+<td align="center">
+<b>President, <a href="https://github.com/hacksu">HacKSU</a></b><br>
+I lead 15+ executive members and a club of 100+, running a yearly hackathon, a CTF, and workshops. I'm currently building our <a href="https://bingo.hacksu.com/">Bingo System</a>.
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://ksucombat.vercel.app/"><img src="./profile/ksucombat.webp" alt="KSU Combat Robotics" width="96"></a></td>
+<td align="center">
+<b>President and Lead Developer, <a href="https://ksucombat.vercel.app/">KSU Combat Robotics</a></b><br>
+I lead 30+ members who design, build, and repair combat robots for competition.
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/YoyoJesus/SCI-Lab-BadgeSoftware"><img src="./profile/kent-state-cs.png" alt="Kent State Computer Science" width="80"></a></td>
+<td align="center">
+<b>Undergraduate Researcher, Kent State</b><br>
+I built <a href="https://github.com/YoyoJesus/SCI-Lab-BadgeSoftware">wearable Bluetooth badges</a> that detect who is speaking and classify how effective a meeting was. Best Presentation, 2026 Choose Ohio First Research Symposium.
+</td>
+</tr>
+</table>
+</div>
 
 <p align="center">
 Currently learning<br>
@@ -24,12 +49,6 @@ Currently learning<br>
 <img src="./profile/tech-meshtastic.svg" alt="Meshtastic" height="28">
 <img src="./profile/tech-postgresql.svg" alt="PostgreSQL" height="28">
 <img src="./profile/tech-reticulum.svg" alt="Reticulum" height="28">
-</p>
-
-<p align="center">
-<a href="https://github.com/hacksu"><img src="./profile/hacksu.svg" alt="HacKSU" height="64"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://ksucombat.vercel.app/"><img src="./profile/ksucombat.webp" alt="KSU Combat Robotics" height="64"></a>
 </p>
 
 <h2 align="center">Featured Projects</h2>
