@@ -108,7 +108,7 @@ AI ticket triage that assigns each ticket based on its content and each person's
 
 <!-- stats:start -->
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg"><img src="./profile/stats.svg" alt="2,479 commits (last year), 436 pull requests, 545 issues, 4,247 contributions (since Jun 4, 2019), 2 day current streak (Dec 20 - Dec 21), 20 day longest streak (Oct 18 - Nov 6), 30 repos contributed to (last year), 2 stars earned, A- rank" width="410"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/languages-dark.svg"><img src="./profile/languages.svg" alt="Most used languages: HTML 33.9%, TypeScript 20.4%, Python 17.1%, Svelte 13.4%, C++ 8.5%, JavaScript 3.3%, CSS 2.5%, Typst 0.8%" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg"><img src="./profile/stats.svg" alt="2,509 commits (last year), 443 pull requests, 545 issues, 4,285 contributions (since Jun 4, 2019), 3 day current streak (Dec 20 - Dec 22), 20 day longest streak (Oct 18 - Nov 6), 30 repos contributed to (last year), 2 stars earned, A- rank" width="410"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/languages-dark.svg"><img src="./profile/languages.svg" alt="Most used languages: HTML 33.9%, TypeScript 20.4%, Python 17.3%, Svelte 13.4%, C++ 8.5%, JavaScript 3.3%, CSS 2.5%, Typst 0.8%" width="410"></picture>
 </p>
 <!-- stats:end -->
